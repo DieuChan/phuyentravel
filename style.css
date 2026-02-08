@@ -459,3 +459,13 @@ font-weight: 600;
         grid-template-columns: 1fr;
     }
 }
+.video-box {
+    list-style: none;
+    margin-bottom: 15px;
+}
+
+.video-box video {
+    width: 100%;
+    max-width: 800px;
+    border-radius: 10px;
+}
